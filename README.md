@@ -6,22 +6,30 @@ A Windows desktop utility for preparing multiple microSD cards in parallel. Copy
 
 **Interface language:** Russian. This repository distributes Windows builds and release notes. The application source code is private.
 
+## Install and update
+
+[Download the RC5.0.2 Windows installer](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases/download/v1.0-rc5.0.2/BroTech-MultiCopy-Setup.exe) · [Read the pre-release notes](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases/tag/v1.0-rc5.0.2)
+
+Close any earlier version before installing. RC5.0.2 checks GitHub for newer 1.0 release candidates at startup and on demand. You decide whether to install an update. The installer is unsigned. Test with spare cards before using this preview in production.
+
+The controls and statuses below are translated into English for reference.
+
 ## Prepare a batch
 
-1. Connect the readers and refresh the device list (**Обновить карты**). Check each drive letter, volume label and capacity.
-2. Select the destination cards and choose a source folder. Use **Назначить сборку** to override the source for an individual card.
+1. Connect the readers and refresh the device list. Check each drive letter, volume label and capacity.
+2. Select the destination cards and choose a source folder. Use **Assign build** to override the source for an individual card.
 3. Set the number of simultaneous writes. Start with one or two if your USB hub disconnects under load.
-4. Enable **Проверять SHA-256** to verify the copied files. Optional automatic ejection (**Автоизвлечение**) requests removal for successfully verified cards.
-5. Start the batch with **Начать запись**. Review the result for each card before removing it.
+4. Enable **Verify SHA-256** to verify the copied files. Optional automatic ejection requests removal for successfully verified cards.
+5. Start the batch with **Start writing**. Review the result for each card before removing it.
 
 ## Read the results
 
 | App status | What it means |
 | --- | --- |
-| Проверено | Verification passed. |
-| Готово | Copying finished without full SHA-256 verification. |
-| Отменено | The job was cancelled. Partial files may remain. |
-| Ошибка | The job failed. Check the error log before retrying. |
+| Verified | Verification passed. |
+| Done | Copying finished without full SHA-256 verification. |
+| Cancelled | The job was cancelled. Partial files may remain. |
+| Error | The job failed. Check the error log before retrying. |
 
 A finished queue can include cancelled or failed jobs. Check the counts before handing out the cards.
 
