@@ -1,29 +1,29 @@
 # BroTech MultiCopy PRO
 
-**Windows · microSD · Параллельная запись и проверка SHA-256**
+A Windows desktop utility for preparing multiple microSD cards in parallel. Copy one folder to an entire batch or assign a different folder to each card. Files go directly into the card root, preserving subfolders.
 
-BroTech MultiCopy PRO помогает подготовить несколько карт памяти за один запуск. Можно выбрать общую папку для всей партии или назначить отдельную сборку каждой карте. Программа копирует содержимое папки прямо в корень карты, сохраняя структуру каталогов.
+[Releases](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases) · [Report an issue](https://github.com/ARmERio/BroTech-MultiCopy-PRO/issues/new)
 
-[Релизы и описания версий](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases) · [Сообщить об ошибке](https://github.com/ARmERio/BroTech-MultiCopy-PRO/issues/new)
+**Interface language:** Russian. This repository distributes Windows builds and release notes. The application source code is private.
 
-## Как записать партию
+## Prepare a batch
 
-1. Подключи картридеры и нажми **Обновить карты**. Сверь буквы дисков, метки и объём.
-2. Отметь нужные карты и выбери папку с файлами. Для разных сборок используй **Назначить сборку**.
-3. Укажи число одновременных записей. Если хаб работает нестабильно, начни с одной или двух.
-4. Включи **Проверять SHA-256**. Если нужно, включи **Автоизвлечение**.
-5. Нажми **Начать запись** и дождись итогов по каждой карте.
+1. Connect the readers and refresh the device list (**Обновить карты**). Check each drive letter, volume label and capacity.
+2. Select the destination cards and choose a source folder. Use **Назначить сборку** to override the source for an individual card.
+3. Set the number of simultaneous writes. Start with one or two if your USB hub disconnects under load.
+4. Enable **Проверять SHA-256** to verify the copied files. Optional automatic ejection (**Автоизвлечение**) requests removal for successfully verified cards.
+5. Start the batch with **Начать запись**. Review the result for each card before removing it.
 
-## Как читать результаты
+## Read the results
 
-| Статус | Что это значит |
+| App status | What it means |
 | --- | --- |
-| Проверено | Запись завершена, контрольные суммы совпали. |
-| Готово | Запись завершена без полной проверки SHA-256. |
-| Отменено | Запись остановлена. На карте может остаться часть файлов. |
-| Ошибка | Открой журнал ошибок и проверь причину перед повторной записью. |
+| Проверено | Verification passed. |
+| Готово | Copying finished without full SHA-256 verification. |
+| Отменено | The job was cancelled. Partial files may remain. |
+| Ошибка | The job failed. Check the error log before retrying. |
 
-Завершение очереди означает, что активных заданий больше нет. Перед выдачей карт проверь количество успешных, отменённых и ошибочных заданий.
+A finished queue can include cancelled or failed jobs. Check the counts before handing out the cards.
 
 > [!WARNING]
-> Форматирование удаляет данные на выбранном разделе. Перед подтверждением сверь диск и сохрани нужные файлы. Перед отключением карты дождись подтверждения безопасного извлечения от Windows.
+> Formatting erases data on the selected volume. Back up files and confirm the target drive first. Wait for Windows to confirm safe removal before disconnecting a reader.
