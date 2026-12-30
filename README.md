@@ -8,9 +8,9 @@ A Windows desktop utility for preparing multiple microSD cards in parallel. Copy
 
 ## Install and update
 
-[Download the RC5.0.2 Windows installer](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases/download/v1.0-rc5.0.2/BroTech-MultiCopy-Setup.exe) · [Read the pre-release notes](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases/tag/v1.0-rc5.0.2)
+[Download the RC5.0.3 Windows installer](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases/download/v1.0-rc5.0.3/BroTech-MultiCopy-Setup.exe) · [Read the pre-release notes](https://github.com/ARmERio/BroTech-MultiCopy-PRO/releases/tag/v1.0-rc5.0.3)
 
-Close any earlier version before installing. RC5.0.2 checks GitHub for newer 1.0 release candidates at startup and on demand. You decide whether to install an update. The installer is unsigned. Test with spare cards before using this preview in production.
+Close any earlier version before installing. Versions starting with RC5.0.2 check GitHub for newer 1.0 release candidates at startup and on demand. You decide whether to install an update. The installer is unsigned. Test with spare cards before using this preview in production.
 
 The controls and statuses below are translated into English for reference.
 
